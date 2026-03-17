@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+asyncpg
+python-jose
+passlib
+python-multipart
+experta
+openpyxl
+pydantic
+pydantic-settings
